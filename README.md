@@ -17,7 +17,7 @@ focused on meaningful growth — not just clicks.
 
 ## Still to add
 
-- Contact email / WhatsApp number / audit form link (marked TODO in `index.html`)
+- Contact details are live in `index.html`: marketing@adwordix.com and WhatsApp +91 81043 30050
 - Any client results, testimonials or service-area details Subrata wants shown
 
 ## Preview
